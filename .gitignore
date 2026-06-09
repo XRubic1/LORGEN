@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+*.zip
+blank_lor_extracted
+release_lor_extracted
+blank_lor.zip
+release_lor.zip
+.DS_Store
+tsconfig.tsbuildinfo
